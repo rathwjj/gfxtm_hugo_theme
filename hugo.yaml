@@ -1,0 +1,359 @@
+baseURL: "http://gfxtm.com"
+languageCode: "en-us"
+title: "gfxtm – graf·ix·treme :"
+theme: hugo-profile
+
+# Multilingual configuration
+defaultContentLanguage: "en"
+defaultContentLanguageInSubdir: false
+
+languages:
+  en:
+    languageName: "English"
+    weight: 1
+    contentDir: "content"
+    menu:
+      main:
+        - identifier: blog
+          name: Past Partnerships
+          title: Past Partnerships
+          url: /blogs
+          weight: 1
+outputs:
+  home:
+    - "HTML"
+    - "RSS"
+    - "JSON"
+  page:
+    - "HTML"
+    - "RSS"
+
+enableRobotsTXT: true
+
+#services:
+  #googleAnalytics:
+    #id: G-MEASUREMENT_ID
+  #disqus:
+    #shortname: your-disqus-shortname
+
+pagination:
+  pagerSize: 3
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+Menus:
+  main:
+    - identifier: gallery
+      name: Certification
+      title: Certification
+      url: /gallery
+      weight: 2
+    #Dropdown menu
+    # - identifier: dropdown
+    #   title: Example dropdown menu
+    #   name: Dropdown
+    #   weight: 3
+    # - identifier: dropdown1
+    #   title: example dropdown 1
+    #   name: example 1
+    #   url: /#
+    #   parent: dropdown
+    #   weight: 1
+    # - identifier: dropdown2
+    #   title: example dropdown 2
+    #   name: example 2
+    #   url: /#
+    #   parent: dropdown
+    #   weight: 2
+
+params:
+  title: "gfxtm – graf·ix·treme :"
+  description: Solution with Graphical.
+  # staticPath: ""  # The path to serve the static files from
+  favicon: "/fav.png"
+
+  # Whether to serve bootstrap css and js files from CDN or not. Can be set to true, "css" or "js" to choose between
+  # serving both, only the css, or only the js files through the CDN. Any other value will make so that CDN is not used.
+  # Note the lack of "" in true, it should be of boolean type.
+  useBootstrapCDN: false
+
+  # If you want to load dynamically responsive images from Cloudinary
+  # This requires your images to be uploaded + hosted on Cloudinary
+  # Uncomment and change YOUR_CLOUD_NAME to the Cloud Name in your Cloudinary console
+  # cloudinary_cloud_name: "YOUR_CLOUD_NAME"
+
+  # Whether to add mathjax support on all pages. Alternatively, you can opt-in per page by adding `mathjax: true` in the frontmatter.
+  mathjax: false
+
+  # Whether the fade animations on the home page will be enabled
+  animate: true
+
+  theme:
+    # disableThemeToggle: true
+    # defaultTheme: "light" # dark
+
+  font:
+    fontSize: 1rem # default: 1rem
+    fontWeight: 400 # default: 400
+    lineHeight: 1.5 # default: 1.5
+    textAlign: left # default: left
+
+  # color preference
+  # When using hex codes for colors, quotations must be used along with the # sign
+  # color:
+  #   textColor: "#343a40"
+  #   secondaryTextColor: "#6c757d"
+  #   textLinkColor: "#007bff"
+  #   backgroundColor: "#eaedf0"
+  #   secondaryBackgroundColor: "#64ffda1a"
+  #   primaryColor: "#007bff"
+  #   secondaryColor: "#f8f9fa"
+
+  #   darkmode:
+  #     textColor: "#e4e6eb"
+  #     secondaryTextColor: "#b0b3b8"
+  #     textLinkColor: "#ffffff"
+  #     backgroundColor: "#18191a"
+  #     secondaryBackgroundColor: "#212529"
+  #     primaryColor: "#ffffff"
+  #     secondaryColor: "#212529"
+
+  # If you want to customize the menu, you can change it here
+  navbar:
+    align: ms-auto # Left: ms-auto | center: mx-auto | right: me-auto | Default: ms-auto
+    # brandLogo: "/logo.png" # Logo for the brand | default is the favicon variable
+    # showBrandLogo: false # Show brand logo in nav bar | default is true
+    brandName: "gfxtm" # Brand name for the brand | default is the title variable
+    disableSearch: false
+    # searchPlaceholder: "Search"
+    stickyNavBar:
+      enable : true
+      showOnScrollUp : true
+    enableSeparator: false
+    menus:
+      disableAbout: false
+      disableExperience: false
+      disableEducation: true
+      disableProjects: true
+      disableAchievements: true
+      disableContact: true
+
+  # Hero
+  Hero:
+    enable: true
+    intro: "Greeting, I am"
+    title: "RathWjj."
+    subtitle: "Network & Security Engineer."
+    content: |-
+              I build with code and tinker with hardware, and secure high-stakes infrastructure in Healthcare, Aviation, and Finance.<br>
+              <br><i><font color="orange">Please use the channels below to discuss project requirements or detail.</font></i>
+    image: /images/me.jpg
+    
+    socialLinks:
+      fontAwesomeIcons:
+        - icon: fab fa-github
+          url: https://github.com/rathwjj
+        - icon: fab fa-youtube
+          url: https://www.youtube.com/@RathWjj
+        - icon: fa-brands fa-linkedin
+          url: https://www.linkedin.com/in/rathwjj/
+        - icon: fa-brands fa-whatsapp
+          url: https://wa.me/13653243939
+        - icon: fa-brands fa-telegram
+          url: https://t.me/rathwjj
+        - icon: fa-brands fa-signal-messenger
+          url: https://signal.link/call/#key=sckn-fccn-sztc-qcbk-srkz-nsbr-cgdp-xpdp
+        - icon: fa-brands fa-line
+          url: https://line.me/ti/p/_R9smF6Buy
+      customIcons:
+        - icon: /images/12.jpg
+          url: "http://rathwjj.gfxtm.com"
+
+  # About
+  about:
+    enable: true
+    title: "Service Descriptions"
+    content: |-
+              <br><b><font color="orange">Digital Infrastructure Modernization</font></b> <i>Upgrading your foundation for the modern web.</i>
+              <br>Specialize in migrating legacy systems and databases into high-performance web architectures. By converting fragmented, high-maintenance data into streamlined modern structures, by deliver systems that are fast, secure, and easy to manage.<br>
+              <br><b><font color="orange">Remote Server Operations & Continuity</font></b> <i>Stability you don't have to think about.</i>
+              <br>Providing full-tier remote Linux server management with a focus on maximum uptime. Beyond standard maintenance, by implement comprehensive disaster recovery and automated backup protocols.<br>
+              <br><b><font color="orange">Smart Environment Optimization</font></b> <i>Making complex automation intuitive.</i>
+              <br>Expert design and troubleshooting for Home Assistant ecosystems, by bridge the gap between disparate smart devices to create a unified, responsive interface. Ensure automated environment works as intended.<br>
+
+  # Experience
+  experience:
+    enable: true
+    # title: "Custom Name"
+    items:
+      - company: "gfxtm"
+        companyUrl: "http://gfxtm.com"
+        jobs:
+          - name: "Network and Security Engineer"
+            date: "Jan 2002 - present"
+            content: |
+              <font color="orange">Manage and secure systems for diverse sectors, including Healthcare, Aviation, Manufacturing, Shipping, and Finance.</font>
+
+              - Network Architecture & Security Audits - Designing resilient, audited environments.
+              - Disaster Recovery - Planning and executing robust business continuity strategies.
+              - Hardware Strategy - Procurement consulting and Surveillance System design.
+
+          - name: "Cloud Infrastruture Engineer"
+            date: "Jan 2008 - present"
+            content:  |
+              <font color="orange">Hardening and automating cloud-native systems to ensure secure, cost-effective, and rapid deployment.</font>
+
+              - High-Compliance Architecture - Focused on secure deployment and scalable infrastructure for industries with strict regulatory requirements.
+              - Healthcare Automation - Engineering automated monitoring systems for critical healthcare environments to ensure availability and data integrity.
+
+      - company: "Motorola"
+        companyUrl: "https://www.motorolasolutions.com"
+        jobs:
+          - name: "Technical Support Specialist"
+            date: "Feb 2024 - Apr 2025"
+            content: |
+              <font color="orange">Worked as a Technical Support Specialist</font> at Motorola Solutions Inc. / [Avigilon Alta](https://www.avigilon.com/alta).
+
+              - Supported enterprise customers on 2,500+ Tier 2/3 cases through Slack, Salesforce, and Jira, with expertise in cloud/IAM setup, local and internet traffic routing, and network security troubleshooting.
+              - Accelerated case resolution by directly escalating 100+ complex issues to the development team, while independently resolving 300+ advanced cases.
+              - Strengthened organizational knowledge by publishing 30+ internal technical documents and KB articles focused on cloud, networking, and security scenarios.
+              - Recognized by leadership, peers, and customers for delivering high-quality technical service and improving operational efficiency.
+
+      - company: "AFP"
+        companyUrl: "https://www.afp.gov.au/"
+        jobs: 
+        - name: "Database Security Consultant"
+          date: "Apr 2008 - Sep 2013"
+          content: |
+            <font color="orange">Served as a Database Security Consultant</font> for the Australian Federal Police, working in partnership with the Royal Thai Police on joint Crime Investigation Systems.
+        - name: "Assistant Trainer (Crime Investigation Systems)"
+          date: "Apr 2008 - Jan 2009"
+          content: |
+            <font color="orange">Facilitated Technical training</font> on database security and cryptographic workflows, specifically focusing on multi-layered data fragmentation and decryption protocols to prevent unauthorized lateral access and transfer knowledge from the Australian Federal Police to the Royal Thai Police.
+
+      - company: "AIS"
+        companyUrl: "https://www.ais.th"
+        jobs:
+        - name: "Technical Trainer Engineer"
+          date: "May 1998 - Aug 2000"
+          content: |
+              <font color="orange">Worked as a Technical Trainer Engineer and Project Commitee.</font>
+
+              - Served as a Technical Committee Member for network implementation and developed the comprehensive curriculum for the GSM 2G to 3G infrastructure migration.
+              - Facilitated technical training for the large-scale migration from Microwave communication systems to high-capacity Fiber Optic Networks.
+              - Served on the steering committee for the "One-2-call" prepaid network infrastructure, ensuring system scalability and service availability.
+              - Delivered expert-level training on TCP/IP networking and Unix-based operating systems, including HP-UX and Solaris environments.
+              - Designed and developed the internal technical training database, streamlining curriculum management and trainee progress tracking through custom software architecture.
+        - name: "Network Plannning Engineer"
+          date: "May 1996 - Apr 1998"
+          content: |
+              <font color="orange">Worked as a Transmission and Network Planning Engineer.</font>
+
+              - Utilized GIS mapping for strategic frequency allocation and licensing to ensure regulatory compliance across the national microwave network.
+              - Performed frequency interference analysis and cell site coverage planning to maximize signal integrity and minimize cross-talk in high-density areas.
+              - Engineered nationwide network topology focusing on the integration of Fiber Optic and Microwave backhaul to ensure seamless data handovers and redundancy.<br>
+  
+
+   # Education
+  education:
+    enable: true
+    # title: "Custom Name"
+    index: false
+    items:
+      - title: "Master of Business Administration"
+        school:
+          name: "Mahanokorn University of Technology"
+          url: "https://inter.mut.ac.th/"
+        date: "1998 - 2000"
+        GPA: "3.75 out of 4.0"
+        content: |-
+            <font color="orange">Major</font> - Decision Systems & Information Management.
+            
+            <font color="orange">Thesis</font> - The Impact of Privatization in Mobile Networking / A Comparative Analysis of Subscriber Growth and Economic Outcomes.
+            - Developed predictive models based on Latin American telecommunications data to forecast infrastructure and market trends in Southeast Asia.
+        featuredLink:
+          enable: true
+          name: "Location"
+          url: "https://maps.app.goo.gl/R1xpQBLaTtpUAifR6"
+      - title: "Bachelor of Electrical Engineer"
+        school:
+          name: "Thammsat University"
+          url: "https://tu.ac.th/en/"
+        date: "1992 - 1996"
+        GPA: "2.89 out of 4.0"
+        content: |-
+            <font color="orange">Major</font> -  Power Electrical & Telecommunication.
+            
+            <font color="orange">Thesis</font> - Design and Implementation of a Control System for a 24 VDC to 360 VAC Power Inverter.
+            - Engineered the switching logic and control circuitry for high-voltage DC-to-AC power conversion.
+        featuredLink:
+          enable: true
+          name: "Location"
+          url: "https://maps.app.goo.gl/sExRdaZvUjsWwq6y9"
+      - title: "Cisco Certification"
+        school:
+          name: "Cisco Networking Academy"
+          url: "https://www.netacad.com/"
+        content: |-
+            <font color="orange">Skill:</font><br>
+            Network & Security<br>
+            Python, Javascript, C++<br>
+            Database, Data Analysis and Artificial Intelegent
+        featuredLink:
+          enable: true
+          name: "Transcript"
+          url: "https://drive.google.com/file/d/1S3s8EU1NOJl03whtv_ES5rmFDNatdXHB/"
+      - title: "Microsoft Certification"
+        school:
+          name: "Microsoft Learn"
+          url: "https://learn.microsoft.com/en-us/training/"
+        content: |-
+            <font color="orange">Skill:</font><br>
+            Windows Server, Active Directory Management<br>
+            Azure Cloud Implement and Maintenance<br>
+            Power Bi , Power App , DAX and Dynamics
+        featuredLink:
+          enable: true
+          name: "Transcript"
+          url: "https://learn.microsoft.com/en-us/users/rathwijitrkamjorn-2495/transcript/7639u1z0382m0z7"
+
+  footer:
+    recentPosts:
+      path: "blogs"
+      count: 3
+      title: Past Partnerships
+      enable: true
+      disableFeaturedImage: false
+
+  # List pages like blogs and posts
+  listPages:
+    disableFeaturedImage: false
+
+  # Single pages like blog and post
+  singlePages:
+    socialShare: true
+    readTime:
+      enable: true
+      content: "min read"
+    scrollprogress:
+      enable: true
+    tags:
+      openInNewTab: true
+
+  # For translations
+  terms:
+    read: "Read"
+    toc: "Table Of Contents"
+    copyright: "All rights reserved"
+    emailText: "Check out this site"
+
+  datesFormat:
+    article: "2 Jan 2006"
+    articleList: "2 Jan 2006"
+    articleRecent: "2 Jan 2006"
+
+  #customScripts: -| # You can add custom scripts which will be added before </body> tag
+  #  <script type="text/javascript"><!-- any script here --></script>
